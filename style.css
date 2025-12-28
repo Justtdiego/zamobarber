@@ -1,0 +1,19 @@
+.logo {
+    font-weight: 900;
+    font-size: 24px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--acento);
+    position: relative;
+    overflow: hidden; /* Importante para que el brillo no se salga */
+    background: linear-gradient(90deg, #fff, #555, #fff);
+    background-size: 200%;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: brillo 5s linear infinite;
+}
+
+@keyframes brillo {
+    0% { background-position: -200%; }
+    100% { background-position: 200%; }
+}
